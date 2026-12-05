@@ -15,6 +15,20 @@
       "avatar_url": "https://github.com/ishtiaq-ahmed-dev.png",
       "profile": "https://github.com/ishtiaq-ahmed-dev",
       "contributions": ["code", "design", "doc", "ideas", "maintenance", "test"]
+    },
+    {
+      "login": "RishabhIIITD",
+      "name": "Rishabh Bafna",
+      "avatar_url": "https://github.com/RishabhIIITD.png",
+      "profile": "https://github.com/RishabhIIITD",
+      "contributions": ["security", "test"]
+    },
+    {
+      "login": "sush1202",
+      "name": "Sushmitha",
+      "avatar_url": "https://github.com/sush1202.png",
+      "profile": "https://github.com/sush1202",
+      "contributions": ["bug", "code"]
     }
   ]
 }

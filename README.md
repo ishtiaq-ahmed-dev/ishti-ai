@@ -27,7 +27,8 @@
 </div>
 
 <p align="center">
-  <img src="docs/screenshots/chat.png" alt="ISHTI chat: weather, a reminder, a calculation and a search of past conversations, each answered by the skill named above it" width="900" />
+  <img src="docs/demo.gif" alt="ISHTI demo: it finds the Galaxy S24 Ultra price in Pakistani stores, compares it with the iPhone 15 Pro Max, saves 'my brother is Ali, he lives in Lahore', and recalls it in a new chat" width="900" />
+  <br/><sub>Real answers, sped up where the model is thinking. <a href="https://github.com/ishtiaq-ahmed-dev/ishti-ai/releases/latest">Full 30-second video</a></sub>
 </p>
 
 ISHTI is a personal assistant that lives on your PC. You talk or type, and it remembers, reminds, searches, reads your
@@ -341,6 +342,8 @@ More on testing: [docs/TESTING.md](docs/TESTING.md).
 <table>
   <tr>
     <td align="center" valign="top" width="14%"><a href="https://github.com/ishtiaq-ahmed-dev"><img src="https://github.com/ishtiaq-ahmed-dev.png" width="80px;" alt="Ishtiaq Ahmed"/><br /><sub><b>Ishtiaq Ahmed</b></sub></a><br />💻 🎨 📖 🤔 🚧 ⚠️</td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/RishabhIIITD"><img src="https://github.com/RishabhIIITD.png" width="80px;" alt="Rishabh Bafna"/><br /><sub><b>Rishabh Bafna</b></sub></a><br />🛡️ ⚠️</td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/sush1202"><img src="https://github.com/sush1202.png" width="80px;" alt="Sushmitha"/><br /><sub><b>Sushmitha</b></sub></a><br />🐛 💻</td>
   </tr>
 </table>
 <!-- ALL-CONTRIBUTORS-LIST:END -->
