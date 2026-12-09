@@ -6,7 +6,7 @@
       "base_url": "",
       "model": "gpt-6.1-sol",
       "api_key_env": "ISHTI_API_KEY",
-      "failover_local_model": "gemma3:4b",
+      "failover_local_model": "gemma3:12b",
       "note": "Key: OS credential store (Settings card) or the ISHTI_API_KEY variable, never this file. failover_local_model answers only while the cloud refuses, and only if Ollama is already running with it pulled; empty string disables failover. background_local: memory extraction runs on the local failover model when Ollama already has it (no API tokens). models: optional cheaper model per role, e.g. {\"translator\": \"<mini model>\"}.",
       "background_local": true,
       "models": {}
@@ -15,7 +15,7 @@
     "models": {
       "planner": "qwen3-c4k:14b",
       "coder": "ishti-qwen2.5-coder:14b",
-      "translator": "gemma3:4b"
+      "translator": "gemma3:12b"
     },
     "fallback": "deepseek-r1-c4k:8b",
     "timeout_s": 120
